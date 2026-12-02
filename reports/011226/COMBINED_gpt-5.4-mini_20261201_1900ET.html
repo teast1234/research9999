@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>合併簡報 — gpt-5.4-mini — 美股盤前研究</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #0a0e1a; color: #e8ecf3; line-height: 1.7; }
+.container { max-width: 860px; margin: 0 auto; padding: 40px 24px; }
+header { border-bottom: 1px solid #1a2332; padding-bottom: 24px; margin-bottom: 32px; }
+header h1 { font-size: 1.6em; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.meta { color: #6b7fa3; font-size: 0.85em; }
+.meta span { margin-right: 16px; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: 0.75em; font-weight: 600; margin-left: 8px; vertical-align: middle; }
+.badge.ok { background: #1a3a2a; color: #4ade80; }
+.badge.warn { background: #3a2a1a; color: #fbbf24; }
+.report-body { font-size: 0.95em; }
+.report-body h1, .report-body h2, .report-body h3 { color: #fff; margin: 28px 0 12px; }
+.report-body h4 { color: #93c5fd; margin: 18px 0 8px; font-size: 1.0em; }
+.report-body h1 { font-size: 1.3em; }
+.report-body h2 { font-size: 1.15em; }
+.report-body h3 { font-size: 1.05em; color: #93c5fd; }
+.report-body p { margin-bottom: 12px; color: #c1c9d8; }
+.report-body strong { color: #e8ecf3; }
+.report-body em { color: #93c5fd; }
+.report-body hr { border: none; border-top: 1px solid #1a2332; margin: 24px 0; }
+.report-body a { color: #60a5fa; text-decoration: none; }
+.report-body a:hover { text-decoration: underline; }
+.report-body blockquote { border-left: 3px solid #2563eb; padding: 8px 16px; margin: 16px 0; background: #111827; border-radius: 0 6px 6px 0; color: #93a5c5; }
+.report-body ul, .report-body ol { padding-left: 24px; margin-bottom: 12px; }
+.report-body li { margin-bottom: 6px; color: #c1c9d8; }
+.report-body code { background: #1e293b; padding: 2px 6px; border-radius: 4px; font-size: 0.88em; color: #fbbf24; }
+.report-body pre { background: #1e293b; padding: 16px; border-radius: 8px; overflow-x: auto; margin: 12px 0; }
+.report-body pre code { background: none; padding: 0; }
+.report-body table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+.report-body th, .report-body td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #1a2332; }
+.report-body th { color: #93c5fd; font-weight: 600; font-size: 0.9em; }
+.report-body td { color: #c1c9d8; }
+footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #1a2332; text-align: center; color: #4a5568; font-size: 0.8em; }
+nav { margin-bottom: 24px; }
+nav a { color: #60a5fa; text-decoration: none; font-size: 0.9em; }
+nav a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+<nav><a href="index.html">← 返回首頁</a></nav>
+<header>
+<h1>合併簡報 — gpt-5.4-mini</h1>
+<div class="meta"><span>Generated: 2026-12-01 19:00:09 EST</span><span>Model: gpt-5.4-mini</span></div>
+</header>
+<div class="report-body">
+<p>以下為<strong>合併版今日盤前總結報告</strong>（僅整合你提供的 output Claude、output Grok 與獨立行情快照；不補充外部未提供資訊）。</p>
+<p>我會在每條新聞後標註來源，例如：<strong>[來源：output Grok]</strong>、<strong>[來源：output Claude]</strong>。</p>
+<p>此外，所有提到的現價一律以你提供的<strong>獨立行情快照</strong>為準。</p>
+<p></p>
+<hr>
+<p></p>
+<h1>2026-12-01 美股盤前總結報告</h1>
+<p></p>
+<h2>一、今日市場總覽</h2>
+<p>今天盤前的主軸非常明確，集中在四個方向：</p>
+<p></p>
+<p>1. <strong>能源與地緣風險升溫</strong>：油價受中東局勢推升，對能源股、通膨預期與利率定價都有直接影響。</p>
+<p>2. <strong>宏觀數據偏強</strong>：ISM 製造業與 JOLTS 職缺數據強於預期，強化「經濟韌性 + 通膨黏著」的敘事。</p>
+<p>3. <strong>AI / 半導體持續成為主線</strong>：Nvidia 相關消息、Cerebras 合作與 AI 電力需求概念，持續帶動科技與算力供應鏈。</p>
+<p>4. <strong>個股財報與臨床數據造成劇烈分化</strong>：Rubrik、Vaxcyte 等公司因財報或臨床結果引發明顯波動。</p>
+<p></p>
+<hr>
+<p></p>
+<h2>二、今日必看新聞（合併版，超過 10 條）</h2>
+<p></p>
+<h3>1）霍爾木茲海峽與中東地緣風險推升油價</h3>
+<p>伊朗革命衛隊稱有 <strong>3 艘油輪在霍爾木茲海峽觸雷爆炸起火</strong>；同時胡塞武裝對沙烏地能源設施、利雅得方向發射飛彈與無人機，雖被沙烏地聯盟攔截，但市場明顯提高對供應中斷的警覺。</p>
+<p>對應油價強勢上行，盤前/快照顯示 <strong>CL=F 86.1700</strong>、<strong>BZ=F 91.7800</strong>。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>利多能源股與油服股</li><li>推升通膨預期</li><li>對利率敏感成長股形成壓力</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>2）美國製造業 ISM 與 JOLTS 皆偏強</h3>
+<p>11 月 <strong>ISM 製造業 PMI 為 55.4</strong>，略高於預期；其中新訂單、就業分項上升，價格分項雖回落但仍偏高。</p>
+<p>另外，10 月 <strong>JOLTS 職缺為 7.739M</strong>，高於預期且為 2024 年 5 月以來最高。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>顯示經濟韌性仍在</li><li>支持「通膨不易快速回落」的定價</li><li>對長天期債券不利</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>3）10 年期美債殖利率重返 5% 上方</h3>
+<p>受上述宏觀數據影響，<strong>^TNX = 5.0540</strong>，重回 5% 上方；同時 <strong>TLT = 79.8800</strong>、<strong>IEF = 90.5200</strong>。</p>
+<p>市場對 12/9 FOMC 的升息定價維持高度緊張。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>利空債券</li><li>利多美元與金融股</li><li>對高估值成長股形成壓力</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>4）Nvidia CEO Jensen Huang 國會證詞前釋出聲明</h3>
+<p>Nvidia CEO Jensen Huang 提交預備聲明，重申公司遵守出口管制、未向被認為會轉運的客戶出售受限晶片，並否認相關敏感指控。</p>
+<p>盤中/快照中 <strong>NVDA = 156.6700</strong>。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>短線緩解 AI 供應鏈與出口管制風險</li><li>對 NVDA 與半導體板塊偏正面</li><li>有助維持科技股情緒</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>5）Nvidia 與 Cerebras 宣布多年合作</h3>
+<p>Nvidia 與 Cerebras 宣布合作推動 <strong>agentic inference</strong>，採用 Nvidia GB300 NVL72 與 Cerebras CS-3 的分工架構，並提到未來 roadmap。</p>
+<p>Cerebras 股價因此明顯走強。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>強化 AI 推理基礎設施主題</li><li>對 AI 硬體、推理、雲端基建題材形成催化</li><li>利多整體半導體情緒</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>6）Bloom Energy 因 SpaceX AI 電力需求題材大漲</h3>
+<p>市場報導指出，SpaceX 在德州 Starbase 的規劃中，可能導入約 <strong>4.3 GW Bloom 燃料電池</strong>，用於 AI 數據中心供電。</p>
+<p>這使 Bloom Energy 成為市場關注焦點。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>利多燃料電池、AI 電力與數據中心供應鏈</li><li>強化「AI 需要大量電力」的投資主題</li><li>對相關概念股波動放大</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>7）Rubrik 財報優於預期，但指引引發賣壓</h3>
+<p>Rubrik 盤後公布 Q3 財報，營收與 EPS 均優於預期，訂閱 ARR 也成長，但 Q4 營收指引略顯保守，導致股價盤前/盤中大跌。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>「beat and raise 但仍跌」的典型案例</li><li>對高估值軟體與資安類股情緒不利</li><li>市場更在意短期成長延續性</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>8）Vaxcyte 公布嬰兒 Phase 2 結果，市場解讀偏負面</h3>
+<p>Vaxcyte 公布 VAX-31 嬰兒 Phase 2 劑量探索 topline，雖有安全性與部分指標正面表現，但有 4 個 shared serotypes 未達 benchmark。</p>
+<p>股價因此顯著承壓。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>市場對疫苗臨床數據反應偏嚴苛</li><li>增加後續 Phase 3/產品設計不確定性</li><li>對 biotech 波動形成壓力</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>9）AI 主題全面回溫，科技股情緒改善</h3>
+<p>Nvidia 相關消息、Cerebras 合作與 AI 電力需求題材，共同推動 semis、neocloud、記憶體與整體科技情緒回暖。</p>
+<p>快照顯示 <strong>SPY = 739.0500</strong>，<strong>^VIX = 19.2600</strong>。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>顯示 11 月 AI 拋售後出現修復</li><li>對 QQQ / 半導體 / AI 供應鏈偏正面</li><li>風險偏好回升，但仍受利率壓制</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>10）金價受高殖利率與美元壓力</h3>
+<p>黃金期貨 <strong>GC=F = 3621.5000</strong>。報告指出，金價受到強美元與高殖利率壓制。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>反映無息資產面臨利率壓力</li><li>若油價與通膨預期繼續升溫，金價可能出現拉鋸</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>11）低流動性個股仍有劇烈波動，但不是今日主線</h3>
+<p>報告提到盤面中仍有不少低流動性 penny stock 出現 ±30% 到 ±100% 的大幅異動，但並非今日核心交易主軸。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>代表市場風險偏好仍在，但更偏向題材驅動</li><li>交易上應聚焦核心催化，不宜被雜訊干擾</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>12）CrowdStrike 已提前於 11/23 財報，不是今日新事件</h3>
+<p>Grok 特別註明 CrowdStrike 已提前在 11/23 完成財報，今日並非新財報催化。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>用來排除今日雜訊</li><li>資安板塊今日更受 Rubrik 等同業訊息影響</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>13）不同模型報告均強調：今日沒有重大 FDA / AdCom / 大型 M&A</h3>
+<p>Grok 明確提到今日沒有重大 FDA 審查、AdCom 或大型併購事件。</p>
+<p><strong>[來源：output Grok]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>生技與醫療板塊主要受公司自身事件驅動</li><li>市場焦點集中在宏觀、能源與 AI 主線</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h3>14）Claude 版本明確表示需要搜尋今天的即時新聞</h3>
+<p>Claude 的輸出本身是方法論式回應，表示需要搜索今天的實時新聞來回答問題，並會覆蓋多個分類。</p>
+<p><strong>[來源：output Claude]</strong></p>
+<p></p>
+<p><strong>影響判斷：</strong></p>
+<ul><li>Claude 並未提供具體新聞內容</li><li>但其回應反映該模型判斷本題需依賴即時資訊蒐集</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h2>三、盤前交易重點整理</h2>
+<p></p>
+<h3>最強主線</h3>
+<p>1. <strong>能源 / 油價上行</strong></p>
+<p>2. <strong>利率上行、殖利率重返 5%</strong></p>
+<p>3. <strong>AI / 半導體反彈</strong></p>
+<p>4. <strong>個股事件驅動的高波動交易</strong></p>
+<p></p>
+<h3>對盤面最直接的資產影響</h3>
+<ul><li><strong>油價：</strong> CL=F 86.1700、BZ=F 91.7800</li><li><strong>美債：</strong> ^TNX 5.0540、TLT 79.8800、IEF 90.5200</li><li><strong>科技：</strong> NVDA 156.6700、SPY 739.0500、^VIX 19.2600</li><li><strong>貴金屬：</strong> GC=F 3621.5000</li></ul>
+<p></p>
+<h3>盤前交易員最該關注的風險/機會</h3>
+<ul><li>若中東局勢持續升溫，<strong>能源股與油價</strong>可能延續強勢</li><li>若利率繼續維持高位，<strong>高估值成長股</strong>仍會受壓</li><li><strong>NVDA、半導體、AI 電力供應鏈</strong>仍是市場焦點</li><li><strong>Rubrik、Vaxcyte</strong> 類型的單一事件股，波動可能很大</li></ul>
+<p></p>
+<hr>
+<p></p>
+<h2>四、來源對照簡表</h2>
+<p></p>
+<ul><li><strong>output Grok</strong>：提供了大部分具體新聞，包括地緣油價、ISM/JOLTS、殖利率、NVDA、Cerebras、Bloom Energy、Rubrik、Vaxcyte、AI 主題與市場總結。</li><li><strong>output Claude</strong>：僅表示需要搜索即時新聞，未提供具體事件。</li><li><strong>獨立行情快照</strong>：用於校準現價，已在本文中統一採用：</li></ul>
+<p>  - CL=F 86.1700</p>
+<p>  - BZ=F 91.7800</p>
+<p>  - GC=F 3621.5000</p>
+<p>  - TLT 79.8800</p>
+<p>  - IEF 90.5200</p>
+<p>  - NVDA 156.6700</p>
+<p>  - SPY 739.0500</p>
+<p>  - ^TNX 5.0540</p>
+<p>  - ^VIX 19.2600</p>
+<p>  - 其他標的亦已按快照保留</p>
+<p></p>
+<hr>
+<p></p>
+<p>如果你要，我下一步可以把這份內容再整理成：</p>
+<p>1. <strong>券商晨會風格的一頁式摘要</strong>，或</p>
+<p>2. <strong>表格版（新聞 / 影響 / 來源 / 關聯標的）</strong>。</p>
+</div>
+<footer>Generated 2026-12-01 19:03 ET · Powered by Poe API · Hosted on GitHub Pages</footer>
+</div>
+</body>
+</html>
