@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="report-type" content="geotrade">
+<meta name="report-model" content="gpt-5.4">
+<meta name="report-generated" content="2026-12-29 19:20:33 EST">
+<title>全球資產定價主線：中東航運風險仍在、俄烏節點打擊未停、台海政策訊號轉噪音化</title>
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif;
+  background: #0f1419; color: #e6e6e6; line-height: 1.65; padding: 16px;
+}
+.wrap { max-width: 1320px; margin: 0 auto; }
+nav { margin-bottom: 14px; }
+nav a { color: #7fdbff; text-decoration: none; font-size: 0.9rem; }
+nav a:hover { text-decoration: underline; }
+h1 { font-size: 1.35rem; color: #ffd166; border-left: 5px solid #ffd166; padding-left: 12px; margin-bottom: 6px; }
+.subtitle { color: #9aa5b1; font-size: 0.85rem; margin-bottom: 8px; padding-left: 17px; }
+.stamp { color:#7fdbff; font-size:0.8rem; padding-left:17px; margin-bottom:14px; }
+.core { background:#1a2029; border-left:4px solid #ffd166; padding:12px 14px; font-size:0.9rem; color:#dfe6e9; margin:0 0 28px 0; }
+h2 { font-size: 1.1rem; margin: 28px 0 4px; padding: 10px 14px; border-radius: 8px 8px 0 0; }
+.s-attack { background: linear-gradient(90deg,#c0392b,#7d241a); color:#fff; }
+.s-defense { background: linear-gradient(90deg,#2471a3,#154360); color:#fff; }
+.s-both { background: linear-gradient(90deg,#1e8449,#145a32); color:#fff; }
+.s-strat { background: linear-gradient(90deg,#8e44ad,#4a235a); color:#fff; }
+.s-tools { background: linear-gradient(90deg,#1f618d,#154360); color:#fff; }
+.s-item-action { background: linear-gradient(90deg,#922b21,#641e16); color:#fff; }
+.s-item-watch { background: linear-gradient(90deg,#b9770e,#7e5103); color:#fff; }
+.s-item-tail { background: linear-gradient(90deg,#5d6d7e,#34495e); color:#fff; }
+.item-wrap { margin-bottom: 36px; border: 1px solid #2c333d; border-radius: 10px; padding: 0 0 12px; background:#12171e; }
+.item-wrap > h2 { margin: 0 0 0; border-radius: 9px 9px 0 0; }
+.item-body { padding: 12px 12px 4px; }
+.logic { background:#1a2029; border-left:4px solid #ffd166; padding:10px 14px; font-size:0.85rem; color:#c8cdd4; margin-bottom:10px; }
+.grid4 { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:14px; }
+@media (max-width: 900px) { .grid4 { grid-template-columns:1fr; } }
+.box { background:#1a2029; border:1px solid #2c333d; border-radius:8px; padding:10px 12px; }
+.box h3 { font-size:0.82rem; color:#ffd166; margin-bottom:6px; letter-spacing:0.04em; }
+.box p { font-size:0.84rem; color:#c8cdd4; }
+.table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:0 0 8px 8px; margin-bottom:12px; }
+table { width:100%; border-collapse:collapse; min-width:1000px; background:#161b22; }
+th, td { border:1px solid #2c333d; padding:9px 11px; text-align:left; vertical-align:top; font-size:0.83rem; }
+th { background:#20262f; color:#ffd166; font-weight:600; white-space:nowrap; }
+td:first-child { font-weight:600; color:#fff; }
+.dir-short { color:#e74c3c; font-weight:700; }
+.dir-long { color:#2ecc71; font-weight:700; }
+.price { color:#7fdbff; font-weight:700; white-space:nowrap; }
+.lvl { line-height:1.9; }
+.lvl .lim { color:#f1c40f; font-weight:600; }
+.lvl .sl { color:#e74c3c; font-weight:600; }
+.lvl .tp { color:#2ecc71; font-weight:600; }
+.tag { display:inline-block; width:38px; font-size:0.72rem; color:#9aa5b1; }
+.tier { display:inline-block; font-size:0.7rem; padding:2px 7px; border-radius:10px; font-weight:600; margin-top:6px; }
+.t1 { background:#c0392b; color:#fff; }
+.t2 { background:#d68910; color:#fff; }
+.na { color:#9aa5b1; font-style:italic; }
+.warn { background:#3d2c00; color:#ffd166; padding:1px 5px; border-radius:4px; font-size:0.75rem; }
+.logic-cell b { color:#ffd166; }
+.logic-cell .var { color:#7fdbff; font-weight:600; }
+.logic-cell .risk { color:#e74c3c; font-weight:600; }
+.mech { display:block; margin-top:6px; padding-top:5px; border-top:1px dotted #2c333d; }
+.mech-label { color:#9aa5b1; font-size:0.75rem; font-weight:600; }
+.summary { margin-top:30px; background:linear-gradient(135deg,#1a2029,#0f1419); border:2px solid #ffd166; border-radius:10px; padding:18px; }
+.summary h2 { background:none; color:#ffd166; padding:0; margin:0 0 10px; font-size:1.15rem; }
+.summary blockquote { border-left:4px solid #2ecc71; padding-left:14px; margin:8px 0; color:#dfe6e9; font-size:0.9rem; }
+.tradebook { margin-top:28px; border:2px solid #34d399; border-radius:10px; padding:0 0 12px; background:#101820; }
+.tradebook > h2 { margin:0; border-radius:8px 8px 0 0; background:linear-gradient(90deg,#0f766e,#115e59); color:#fff; }
+.disc { margin-top:16px; font-size:0.8rem; color:#9aa5b1; padding:12px; background:#161b22; border-radius:8px; border:1px dashed #2c333d; }
+code { background:#2c333d; padding:1px 5px; border-radius:4px; color:#7fdbff; font-size:0.8rem; }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="../../index.html">← 返回首頁</a></nav>
+<h1>全球資產定價主線：中東航運風險仍在、俄烏節點打擊未停、台海政策訊號轉噪音化</h1>
+<div class="subtitle">承接前3輪同一批5條新聞；保留全部事件，並補上可核驗場內現價快照與可執行交易清單</div>
+<div class="stamp">📡 報價快照：2026-12-29 (Tuesday) 19:20 ET。CL=F 78.6000、BZ=F 86.8000、HO=F 3.0790、RB=F 2.4210、GC=F 3552.9000、USO 133.1300、XLE 63.1100、XOM 162.8400、VLO 377.7100、MPC 376.5700、PSX 261.8500、TLT 79.4500、IEF 90.5100、NVDA 140.1100、SPY 736.2700、^TNX 5.0640、^VIX 15.5500、USD/CAD 1.4411、USD/JPY 162.7180；另查得 AMD 476.95、TSM 342.75、AAL 12.17、UAL 107.88、CCL 29.85。</div>
+<div class="core">今天真正有價格含量的仍不是單一戰線全面失控，而是三條線疊加：荷莫茲航運風險未解除、俄烏在年末停火窗口前後仍有打擊與外溢風險、台海政策表述開始被市場當成供應鏈折現率訊號。金融面上，能源與煉化鏈仍是最乾淨的進攻表達，黃金與日圓屬防守腿，但美債殖利率在5.0640附近意味避險資產未必全面同漲。古巴與北韓仍保留在監控清單內，但今天對全球主流可交易資產的定價權明顯低於中東與俄烏。</div>
+
+<section class="item-wrap">
+<h2 class="s-item-action">【第①項｜行動級】荷莫茲海峽再傳油輪觸雷，能源供應風險溢價仍是今日第一主線 · 26.12.29</h2>
+<div class="item-body">
+<div class="grid4">
+  <div class="box"><h3>事件內容</h3><p>AP 引述伊朗官媒與革命衛隊海軍說法稱，3 艘油輪在通過荷莫茲海峽時觸及水雷，發生爆炸與起火；其中 1 艘位於阿曼 Khasab 港北方，另外 2 艘位於海峽以西。報導同時指出，中東原油仍持續外運，但目前需要美軍護航與繞道管線支撐，顯示航道可通、但風險顯著上升。</p></div>
+  <div class="box"><h3>市場反應</h3><p>相對昨日，市場對中東供應中斷尾部風險仍在重新定價，但沒有演成全面失控，所以盤中與收盤呈現兩套價格：一套是即時供應未全面中斷，一套是航運、保險與護航成本上升的尾部溢價仍在。今天對可交易資產最直接的支撐仍落在原油、成品油、煉化股與部分避險資產。</p></div>
+  <div class="box"><h3>政治角度</h3><p>這不是單純事故，而是伊朗周邊海上風險管理失效的訊號。即便不是正式封鎖荷莫茲，只要市場認知到保險、航道、護航與改道成本持續上升，能源定價就不需要等到實際斷供才會上修；關鍵在於目前更像低強度但持久的海上騷擾，而非一次性全面關閉海峽。</p></div>
+  <div class="box"><h3>金融角度</h3><p>最乾淨的場內表達仍是 ICE:BRN、CME:CL、CME:HO front、ICE:gasoil front；若偏股票，則以 NYSE:VLO、NYSE:MPC、NYSE:PSX 這類美國下游煉化商作代理更易執行。若判斷風險會從原油轉向成品油緊張，HO 與 gasoil 的敏感度通常高於單押 CL；若只是風險溢價而非真斷供，煉化股可能比廣義能源股更有穿透性。</p></div>
+</div>
+
+<h2 class="s-tools">會影響哪些金融工具 / 產品</h2>
+<div class="logic"><b>本項事件的傳導清單。</b>按期貨、期權、股票、債券、加密貨幣、外匯六類列舉；沒有穩定連結的類別標明「不建議納入」，不為填滿而編造。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>類別</th><th>產品</th><th>方向</th><th>為何受影響（傳導）</th></tr></thead>
+<tbody>
+<tr><td rowspan='5'>1) 期貨</td><td>WTI 原油期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>中東海運風險升高時，全球原油風險溢價先體現在前端油價。</td></tr><tr><td>Brent 原油期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>Brent 對中東航運與全球海運風險映射更直接。</td></tr><tr><td>取暖油期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>若市場從原油轉向成品油物流與中間餾分偏緊，HO 通常更敏感。</td></tr><tr><td>ICE Gasoil 期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>歐洲柴油鏈與海運風險高度相關，是更純的成品鏈表達。</td></tr><tr><td>黃金期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>避險腿受惠於尾部風險上升，但會受殖利率壓制。</td></tr><tr><td rowspan='3'>2) 期權</td><td>WTI 原油期權</td><td class='dir-long'>BUY VOL / CALL</td><td class='logic-cell'>headline 風險容易造成跳空，隱含波動率與看漲保費常先被買上去。</td></tr><tr><td>Brent 原油期權</td><td class='dir-long'>BUY VOL / CALL</td><td class='logic-cell'>若市場無法排除護航升級與報復循環，Brent vol 最先反應。</td></tr><tr><td>黃金期權</td><td class='dir-long'>BUY CALL</td><td class='logic-cell'>若事件被升格為中東航運安全惡化，黃金尾部保護需求會上升。</td></tr><tr><td rowspan='4'>3) 股票</td><td>Valero Energy</td><td class='dir-long'>BUY</td><td class='logic-cell'>成品油緊張與煉化利差改善時，VLO 是最直接的下游代理之一。</td></tr><tr><td>Marathon Petroleum</td><td class='dir-long'>BUY</td><td class='logic-cell'>若市場交易煉化受益而非單純油價，MPC 的穿透性高。</td></tr><tr><td>Phillips 66</td><td class='dir-long'>BUY</td><td class='logic-cell'>同樣受益於成品鏈緊張與煉化利差。</td></tr><tr><td>Exxon Mobil</td><td class='dir-long'>BUY</td><td class='logic-cell'>若市場只做廣義油價抬升，XOM 是較穩健的大型能源股代理。</td></tr><tr><td rowspan='3'>4) 債券</td><td>10年美債期貨</td><td class='na'>不確定</td><td class='logic-cell'>地緣避險利多美債，但油價上行又推高通膨預期，兩力對沖。</td></tr><tr><td>20年以上美債 ETF</td><td class='dir-short'>不確定 / SELL</td><td class='logic-cell'>長端對通膨與期限溢價更敏感，油價型地緣風險未必利多長債。</td></tr><tr><td>7-10年美債 ETF</td><td class='na'>中性</td><td class='logic-cell'>若只做溫和避險，IEF 較 TLT 乾淨。</td></tr><tr><td rowspan='2'>5) 加密貨幣</td><td>比特幣期貨</td><td class='na'>不確定</td><td class='logic-cell'>BTC 對地緣事件不是穩定避險資產，常受整體去槓桿影響。</td></tr><tr><td>比特幣現貨</td><td class='na'>不確定</td><td class='logic-cell'>可觀察風險偏好，但不宜作主表達。</td></tr><tr><td rowspan='3'>6) 外匯貨幣對</td><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='logic-cell'>避險情緒上升時日圓通常受益。</td></tr><tr><td>歐元兌美元</td><td class='dir-short'>SELL</td><td class='logic-cell'>若油價與海運風險升高，歐洲能源脆弱性通常不利歐元。</td></tr><tr><td>美元兌瑞郎</td><td class='dir-short'>SELL</td><td class='logic-cell'>瑞郎也是典型避險貨幣。</td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-attack">一、穿透性強（易形成延續多日行情）</h2>
+<div class="logic"><b>判斷邏輯：</b>穿透性 = 定價驅動因子是「結構性慢變量」（供需路徑、庫存、運距、產能、政策路徑）而非「情緒性快變量」。慢變量單向釋放、有慣性、可被後續數據反覆坐實，適合順勢趨勢單 + 移動止損。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>穿透邏輯（驅動變量／傳導機制／時間尺度／失效條件）</th></tr></thead>
+<tbody>
+<tr><td>Valero Energy</td><td class='dir-long'>BUY</td><td class='price'>377.7100<br><span class='warn'>Yahoo Finance 獨立快照 2026-12-29 19:20 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>374.0</span><br><span class='tag'>SL</span><span class='sl'>366.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>荷莫茲航運風險轉成成品油與煉化利差交易</span><span class='mech'><span class='mech-label'>傳導機制：</span>若市場定價的是成品鏈偏緊而非單純 headline，煉化股通常比大盤與大型油股更能延續</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–10 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>後續消息明確降溫且 VLO 跌回 366 下方</span></span><span class='tier t1'>高穿透 第一梯隊</span></td></tr><tr><td>Marathon Petroleum</td><td class='dir-long'>BUY</td><td class='price'>376.5700<br><span class='warn'>Yahoo Finance 獨立快照 2026-12-29 19:20 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>373.0</span><br><span class='tag'>SL</span><span class='sl'>365.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>海運擾動推升成品鏈風險溢價</span><span class='mech'><span class='mech-label'>傳導機制：</span>MPC 對美國下游煉化利差與成品油緊張的股權映射直接</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–10 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若後續護航與保險消息降溫、股價失守 365</span></span><span class='tier t1'>高穿透 第一梯隊</span></td></tr><tr><td>Phillips 66</td><td class='dir-long'>BUY</td><td class='price'>261.8500<br><span class='warn'>Yahoo Finance 獨立快照 2026-12-29 19:20 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>259.5</span><br><span class='tag'>SL</span><span class='sl'>254.0</span><br><span class='tag'>TP</span><span class='tp'>272.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>成品鏈偏緊與煉化受益</span><span class='mech'><span class='mech-label'>傳導機制：</span>PSX 雖彈性略低，但穩定度高，適合作為次級進攻腿</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–10 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若原油與成品油同步回吐、PSX 跌破 254</span></span><span class='tier t1'>中高穿透</span></td></tr><tr><td>WTI 原油期貨 front-month</td><td class='dir-long'>BUY</td><td class='price'>78.6000<br><span class='warn'>獨立行情快照 CL=F 2026-12-29 19:00 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>78.0</span><br><span class='tag'>SL</span><span class='sl'>76.4</span><br><span class='tag'>TP</span><span class='tp'>81.8</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>荷莫茲供應與運輸尾部風險再定價</span><span class='mech'><span class='mech-label'>傳導機制：</span>即使未實際斷供，風險溢價也可先抬高前端油價</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–5 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若後續新聞證實僅孤立事故且 CL 跌破 76.4</span></span><span class='tier t1'>中高穿透</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-defense">二、防守性強（波動有限、情緒退潮快、適合對沖或短打）</h2>
+<div class="logic"><b>判斷邏輯：</b>由情緒性快變量（避險溢價、隱含波動率）驅動，屬「脈衝-衰減」。不適合裸持趨勢單，適合對沖腿或短打。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>角色</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>防守性質（為何穿透性弱／為何防守性強／風險）</th></tr></thead>
+<tbody>
+<tr><td>美元兌日圓</td><td class='na'>對沖腿</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span><br><span class='warn'>以反彈做空</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>headline risk 上升時日圓承接避險</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>若事件未擴大，匯價仍會被美日利差與殖利率主導</span><span class='mech'><span class='mech-label'>為何防守性強：</span>可快速承接短線 risk-off，不需依賴成品鏈持續走強</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若美債殖利率續升、美元主線偏強，USD/JPY 可能不跌反升</span></span></td></tr><tr><td>美元兌瑞郎</td><td class='na'>短打避險</td><td class='price'>0.8676</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>0.8690</span><br><span class='tag'>SL</span><span class='sl'>0.8740</span><br><span class='tag'>TP</span><span class='tp'>0.8580</span><br><span class='warn'>以反彈做空</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>一般性避險配置</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>與事件本身的供應鏈映射較弱</span><span class='mech'><span class='mech-label'>為何防守性強：</span>瑞郎避險屬性明確，可作對沖腿</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若美元整體轉強，CHF 可能跑輸日圓</span></span></td></tr><tr><td>黃金期貨 front-month</td><td class='na'>避險腿</td><td class='price'>3552.9000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3545.0</span><br><span class='tag'>SL</span><span class='sl'>3518.0</span><br><span class='tag'>TP</span><span class='tp'>3605.0</span><br><span class='warn'>回檔承接</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>中東尾部風險升高帶來避險買盤</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>若利率與美元同時上行，黃金上漲斜率可能受抑</span><span class='mech'><span class='mech-label'>為何防守性強：</span>在跨資產 risk-off 時通常比股票更穩定</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>10Y 殖利率維持 5.0640 附近會壓抑上行空間</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-both">三、可兼顧兩者（進可攻、退可守）</h2>
+<div class="logic"><b>判斷邏輯：</b>兼顧型 = 結構（進攻）+ 對沖（防守）內建於同一結構。能過濾整體 beta，只保留與本則新聞對應的純命題。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品/結構</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>攻守兼顧邏輯（進攻源／防守源／為何抗噪）</th></tr></thead>
+<tbody>
+<tr><td>Valero Energy</td><td class='dir-long'>BUY</td><td class='price'>377.7100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>374.0</span><br><span class='tag'>SL</span><span class='sl'>366.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>吃到成品油與煉化利差的穿透性</span><span class='mech'><span class='mech-label'>防守源：</span>即使原油不大漲，只要成品鏈偏緊仍可能續強</span><span class='mech'><span class='mech-label'>為何抗噪：</span>比單純追 CL 更能過濾 headline 雜訊</span></td></tr><tr><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>若風險升級可快速擴大利潤</span><span class='mech'><span class='mech-label'>防守源：</span>作為 VLO/MPC 多單的對沖腿</span><span class='mech'><span class='mech-label'>為何抗噪：</span>能對沖部分股市與利率波動噪音</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-strat">四、策略推薦（事件驅動視角，附觸發條件）</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>策略</th><th>類型</th><th>交易價位（Limit / SL / TP）</th><th>邏輯 / 觸發條件（進場理由／工具選擇／加碼／止損反手）</th></tr></thead>
+<tbody>
+<tr><td>策略 A</td><td>核心進攻</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>374.0</span><br><span class='tag'>SL</span><span class='sl'>366.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span><br><span class='warn'>以 NYSE:VLO 為主倉</span></td><td class='logic-cell'><b>進場理由：</b>回踩 374 附近承接，若後續 headline 轉向護航升級或保險費上調可加碼<span class='mech'><span class='mech-label'>工具選擇：</span>NYSE:VLO</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若 HO=F 站穩 3.0790 上方且煉化股相對 XOM/XLE 繼續走強</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若後續消息明確降溫且 VLO 跌破 366，停止加碼，不建議直接反手空</span></span></td></tr><tr><td>策略 B</td><td>兼顧對沖</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span><br><span class='warn'>以 USD/JPY 空單做對沖腿</span></td><td class='logic-cell'><b>進場理由：</b>USD/JPY 反彈到 163 一帶做空<span class='mech'><span class='mech-label'>工具選擇：</span>即期:USD/JPY</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若油價與黃金同步走強、VIX 抬升，可加碼避險腿</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若美債殖利率續升帶動 USD/JPY 突破 163.80，對沖腿失效</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="item-wrap">
+<h2 class="s-item-action">【第②項｜行動級】俄烏停火窗口前，基輔警告俄方或發動大規模導彈攻擊 · 26.12.29</h2>
+<div class="item-body">
+<div class="grid4">
+  <div class="box"><h3>事件內容</h3><p>AP 報導，烏克蘭官員於週二警告，俄羅斯可能在即將到來的停火窗口前發動重大導彈打擊；另一篇 AP 報導提到，烏方預期俄方可能動用多達 70 枚導彈。另有跨境外溢訊號：波蘭總理 Donald Tusk 表示，週末墜落波蘭的無人機已被情報部門判定為俄方；Putin 也承認上週有俄巡弋飛彈曾進入芬蘭領空，稱屬技術故障。</p></div>
+  <div class="box"><h3>市場反應</h3><p>這條線今天對歐洲防務股與避險資產的交易意義，高於對大盤指數的直接衝擊。即使歐股整體未全面轉弱，導彈襲擊與 NATO 邊緣外溢風險仍持續支撐黃金、防務股與歐元風險折價。</p></div>
+  <div class="box"><h3>政治角度</h3><p>增量不在於戰爭仍在打，而在於停火或節日窗口反而提升突襲誘因。若俄方在節點前加大打擊，政治目的可能是提高談判籌碼、削弱烏方能源與軍工承受力，並在歐美假期時段壓低即時國際政治反應效率；波蘭與芬蘭訊號則提醒市場外溢至 NATO 周邊的偶發風險仍在。</p></div>
+  <div class="box"><h3>金融角度</h3><p>可交易表達以 COMEX:GC、EUR/USD、USD/JPY、NYSE:RTX、NYSE:LMT、LSE:BA.、NASDAQ:IEF 為主。若市場定價升級到 NATO 周邊誤擊層次，先看黃金、日圓與防務股；若只是維持高烈度但不外溢，歐股大盤的壓力通常仍有限。</p></div>
+</div>
+
+<h2 class="s-tools">會影響哪些金融工具 / 產品</h2>
+<div class="logic"><b>本項事件的傳導清單。</b>按期貨、期權、股票、債券、加密貨幣、外匯六類列舉；沒有穩定連結的類別標明「不建議納入」，不為填滿而編造。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>類別</th><th>產品</th><th>方向</th><th>為何受影響（傳導）</th></tr></thead>
+<tbody>
+<tr><td rowspan='4'>1) 期貨</td><td>黃金期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>歐洲周邊軍事升級時，黃金是最直接的全球避險表達。</td></tr><tr><td>Euro FX 期貨</td><td class='dir-short'>SELL</td><td class='logic-cell'>若市場交易歐洲區域風險折價，歐元通常先承壓。</td></tr><tr><td>DAX 指數期貨 front-month</td><td class='dir-short'>SELL</td><td class='logic-cell'>若外溢風險升級，德股會較敏感。</td></tr><tr><td>Euro Stoxx 50 期貨 front-month</td><td class='dir-short'>SELL</td><td class='logic-cell'>可表達區域風險，而非單一國家。</td></tr><tr><td rowspan='3'>2) 期權</td><td>黃金期權</td><td class='dir-long'>BUY CALL</td><td class='logic-cell'>若出現一次性大規模打擊，期權比追期貨更適合吃尾部。</td></tr><tr><td>Euro FX 期權</td><td class='dir-long'>BUY PUT</td><td class='logic-cell'>歐洲風險折價若擴大，6E put 乾淨。</td></tr><tr><td>RTX 單股期權</td><td class='dir-long'>BUY CALL</td><td class='logic-cell'>若市場聚焦導彈與防空需求，RTX 受益邏輯貼近。</td></tr><tr><td rowspan='3'>3) 股票</td><td>RTX Corporation</td><td class='dir-long'>BUY</td><td class='logic-cell'>防空與導彈系統敘事最直接。</td></tr><tr><td>Lockheed Martin</td><td class='dir-long'>BUY</td><td class='logic-cell'>大規模打擊預期會強化補庫與軍費敘事。</td></tr><tr><td>BAE Systems</td><td class='dir-long'>BUY</td><td class='logic-cell'>歐洲安全風險升高時，英國防務股屬區域內場內代理。</td></tr><tr><td rowspan='3'>4) 債券</td><td>7-10年美債 ETF</td><td class='dir-long'>BUY</td><td class='logic-cell'>若市場只做溫和避險，中天期美債比長端更乾淨。</td></tr><tr><td>10年美債期貨</td><td class='dir-long'>BUY</td><td class='logic-cell'>若事件被定義為避險而非通膨衝擊，ZN 受益。</td></tr><tr><td>20年以上美債 ETF</td><td class='dir-long'>BUY / 中性</td><td class='logic-cell'>大幅 risk-off 時可受益，但長端更受通膨與財政擾動。</td></tr><tr><td rowspan='2'>5) 加密貨幣</td><td>比特幣期貨</td><td class='dir-short'>不確定 / SELL</td><td class='logic-cell'>若全球風險偏好下降，BTC 常先被當高波動資產處理。</td></tr><tr><td>以太幣現貨</td><td class='dir-short'>SELL</td><td class='logic-cell'>ETH 對 risk-off 更脆弱。</td></tr><tr><td rowspan='3'>6) 外匯貨幣對</td><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='logic-cell'>避險情緒上升時，日圓是最直接的 G10 表達之一。</td></tr><tr><td>歐元兌美元</td><td class='dir-short'>SELL</td><td class='logic-cell'>戰事在歐洲周邊升級時，歐元通常先吃到區域風險折價。</td></tr><tr><td>英鎊兌美元</td><td class='na'>不確定</td><td class='logic-cell'>英鎊既受歐洲風險拖累，也可能受英國防務股相對支撐。</td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-attack">一、穿透性強（易形成延續多日行情）</h2>
+<div class="logic"><b>判斷邏輯：</b>穿透性 = 定價驅動因子是「結構性慢變量」（供需路徑、庫存、運距、產能、政策路徑）而非「情緒性快變量」。慢變量單向釋放、有慣性、可被後續數據反覆坐實，適合順勢趨勢單 + 移動止損。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>穿透邏輯（驅動變量／傳導機制／時間尺度／失效條件）</th></tr></thead>
+<tbody>
+<tr><td>黃金期貨 front-month</td><td class='dir-long'>BUY</td><td class='price'>3552.9000<br><span class='warn'>獨立行情快照 GC=F 2026-12-29 19:00 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3546.0</span><br><span class='tag'>SL</span><span class='sl'>3516.0</span><br><span class='tag'>TP</span><span class='tp'>3612.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>停火窗口前的大規模導彈風險與 NATO 外溢尾部保費</span><span class='mech'><span class='mech-label'>傳導機制：</span>黃金吃的是區域安全風險與全球避險需求，而非單一企業基本面</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–7 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若僅停留在口頭警告、且 GC 跌破 3516</span></span><span class='tier t1'>高穿透 第一梯隊</span></td></tr><tr><td>歐元兌美元</td><td class='dir-short'>SELL</td><td class='price'>1.0669<br><span class='warn'>Yahoo Finance 歷史收盤頁可核 2026-12-29</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>1.0690</span><br><span class='tag'>SL</span><span class='sl'>1.0735</span><br><span class='tag'>TP</span><span class='tp'>1.0580</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>歐洲區域風險折價</span><span class='mech'><span class='mech-label'>傳導機制：</span>若市場擔心周邊誤擊與政策回應升級，EUR 先弱於 USD</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–5 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若事件未落地且 EUR/USD 重新站穩 1.0735 上方</span></span><span class='tier t1'>高穿透 第一梯隊</span></td></tr><tr><td>7-10年美債 ETF</td><td class='dir-long'>BUY</td><td class='price'>90.5100<br><span class='warn'>獨立行情快照 2026-12-29 19:20 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>90.45</span><br><span class='tag'>SL</span><span class='sl'>90.10</span><br><span class='tag'>TP</span><span class='tp'>91.20</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>若市場做溫和避險，中天期美債承接資金</span><span class='mech'><span class='mech-label'>傳導機制：</span>比長端更少受通膨預期干擾，是事件型避險較乾淨的代理</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–7 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若油價上衝與殖利率再升，使 IEF 跌破 90.10</span></span><span class='tier t1'>中高穿透</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-defense">二、防守性強（波動有限、情緒退潮快、適合對沖或短打）</h2>
+<div class="logic"><b>判斷邏輯：</b>由情緒性快變量（避險溢價、隱含波動率）驅動，屬「脈衝-衰減」。不適合裸持趨勢單，適合對沖腿或短打。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>角色</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>防守性質（為何穿透性弱／為何防守性強／風險）</th></tr></thead>
+<tbody>
+<tr><td>美元兌日圓</td><td class='na'>短打避險</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.70</span><br><span class='tag'>TP</span><span class='tp'>161.20</span><br><span class='warn'>以反彈做空</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>全球避險流入</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>若未出現越境或誤擊異常，匯價可能很快回歸美日利差主線</span><span class='mech'><span class='mech-label'>為何防守性強：</span>即時對沖效果最好，不需要等待防務股重估</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若殖利率續升，USD/JPY 可能壓不下來</span></span></td></tr><tr><td>20年以上美債 ETF</td><td class='na'>防守腿</td><td class='price'>79.4500</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>79.20</span><br><span class='tag'>SL</span><span class='sl'>78.40</span><br><span class='tag'>TP</span><span class='tp'>81.10</span><br><span class='warn'>回踩承接</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>risk-off 時長端有機會反彈</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>同時受通膨與財政因素干擾</span><span class='mech'><span class='mech-label'>為何防守性強：</span>若風險資產出現較大回撤，TLT 的彈性高於 IEF</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>油價帶動通膨預期上行會抑制表現</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-both">三、可兼顧兩者（進可攻、退可守）</h2>
+<div class="logic"><b>判斷邏輯：</b>兼顧型 = 結構（進攻）+ 對沖（防守）內建於同一結構。能過濾整體 beta，只保留與本則新聞對應的純命題。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品/結構</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>攻守兼顧邏輯（進攻源／防守源／為何抗噪）</th></tr></thead>
+<tbody>
+<tr><td>7-10年美債 ETF</td><td class='dir-long'>BUY</td><td class='price'>90.5100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>90.45</span><br><span class='tag'>SL</span><span class='sl'>90.10</span><br><span class='tag'>TP</span><span class='tp'>91.20</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>若風險升級可持續受惠於避險配置</span><span class='mech'><span class='mech-label'>防守源：</span>即使事件未全面爆發，中天期債券下行風險也相對可控</span><span class='mech'><span class='mech-label'>為何抗噪：</span>比直接做歐股指數或防務單股更不受 idiosyncratic 噪音影響</span></td></tr><tr><td>歐元兌美元</td><td class='dir-short'>SELL</td><td class='price'>1.0669</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>1.0690</span><br><span class='tag'>SL</span><span class='sl'>1.0735</span><br><span class='tag'>TP</span><span class='tp'>1.0580</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>地緣升級時歐元可快速反映區域折價</span><span class='mech'><span class='mech-label'>防守源：</span>若只做溫和避險，其實也常弱於美元</span><span class='mech'><span class='mech-label'>為何抗噪：</span>比英鎊更純粹表達歐洲風險</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-strat">四、策略推薦（事件驅動視角，附觸發條件）</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>策略</th><th>類型</th><th>交易價位（Limit / SL / TP）</th><th>邏輯 / 觸發條件（進場理由／工具選擇／加碼／止損反手）</th></tr></thead>
+<tbody>
+<tr><td>策略 A</td><td>核心進攻</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>1.0690</span><br><span class='tag'>SL</span><span class='sl'>1.0735</span><br><span class='tag'>TP</span><span class='tp'>1.0580</span><br><span class='warn'>以 EUR/USD 放空為主</span></td><td class='logic-cell'><b>進場理由：</b>EUR/USD 反彈到 1.0690 一帶放空<span class='mech'><span class='mech-label'>工具選擇：</span>即期:EUR/USD</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若確認大規模導彈打擊、或波蘭/芬蘭/NATO 周邊再出現越境事件可加碼</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若只停留在警告且 EUR/USD 站穩 1.0735，不再追空</span></span></td></tr><tr><td>策略 B</td><td>兼顧對沖</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>90.45</span><br><span class='tag'>SL</span><span class='sl'>90.10</span><br><span class='tag'>TP</span><span class='tp'>91.20</span><br><span class='warn'>以 IEF 做溫和避險</span></td><td class='logic-cell'><b>進場理由：</b>IEF 回踩 90.45 附近承接<span class='mech'><span class='mech-label'>工具選擇：</span>NASDAQ:IEF</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若 SPY 續弱且 TNX 自 5.0640 回落，可再加碼</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若 TNX 向上突破且 IEF 跌破 90.10，撤退</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="item-wrap">
+<h2 class="s-item-watch">【第③項｜監控級】台灣公開反駁 Trump「台灣屬中國」說法，台海風險轉向政策訊號交易 · 26.12.29</h2>
+<div class="item-body">
+<div class="grid4">
+  <div class="box"><h3>事件內容</h3><p>AP 報導，台灣外交部發言人蕭光偉週二公開回應，反駁美國總統 Donald Trump 近日多次暗示台灣是中國的一部分的說法，稱其為錯誤言論。報導並提到，前一天台灣外交部長林佳龍表示「America&#x27;s AI ambitions need Taiwan」，將議題直接連到全球半導體供應鏈。</p></div>
+  <div class="box"><h3>市場反應</h3><p>這條消息對即時油金反應遠小於荷莫茲，但對半導體供應鏈估值折現率有中期影響。市場同時在消化對中出口管制與 AI 交易擁擠問題，因此台海政策不確定性不是孤立事件，而是直接疊加在科技股風險溢價上。</p></div>
+  <div class="box"><h3>政治角度</h3><p>真正重要的不是一句口誤，而是政策模糊性上升。若華府對台表述從戰略模糊滑向口頭讓步、實務維持，北京可能把它視為可操作空間；台北則必須更主動向市場與盟友保證供應鏈穩定性。這會使 2027 年前台海議題更多透過政策訊號、出口管制、軍售與供應鏈去風險化來定價，而不一定先體現在軍事事件。</p></div>
+  <div class="box"><h3>金融角度</h3><p>可交易品種聚焦在 NYSE:TSM、NASDAQ:NVDA、NASDAQ:AMD、USD/JPY、COMEX:GC、CME:6E。最直接的是 TSM 作為台海供應鏈單一股票代理；若市場把此事視為純政治噪音，TSM 壓力有限；若後續美中官員表態互相強化，則會加重全球 AI 鏈估值折價。</p></div>
+</div>
+
+<h2 class="s-tools">會影響哪些金融工具 / 產品</h2>
+<div class="logic"><b>本項事件的傳導清單。</b>按期貨、期權、股票、債券、加密貨幣、外匯六類列舉；沒有穩定連結的類別標明「不建議納入」，不為填滿而編造。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>類別</th><th>產品</th><th>方向</th><th>為何受影響（傳導）</th></tr></thead>
+<tbody>
+<tr><td rowspan='3'>1) 期貨</td><td>Nasdaq 100 期貨 front-month</td><td class='dir-short'>SELL</td><td class='logic-cell'>若市場把事件視為 AI 與半導體供應鏈折現率上升，NQ 比 broad market 更敏感。</td></tr><tr><td>黃金期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>政策不確定性升高帶來中期尾部保費。</td></tr><tr><td>Euro FX 期貨</td><td class='na'>不確定</td><td class='logic-cell'>可作美元相對表達，但不是最直接台海代理。</td></tr><tr><td rowspan='3'>2) 期權</td><td>TSM 單股期權</td><td class='dir-long'>BUY PUT / BUY VOL</td><td class='logic-cell'>事件本質是政策模糊抬高供應鏈風險折價，最適合用單股 options 表達。</td></tr><tr><td>Nasdaq 100 期權</td><td class='dir-long'>BUY PUT</td><td class='logic-cell'>若擔心 AI 鏈估值壓縮，NQ options 比直接追空現貨更合理。</td></tr><tr><td>黃金期權</td><td class='dir-long'>BUY CALL</td><td class='logic-cell'>若後續美中台口徑更混亂，尾部保護需求會升高。</td></tr><tr><td rowspan='3'>3) 股票</td><td>Taiwan Semiconductor ADR</td><td class='dir-short'>SELL</td><td class='logic-cell'>台海供應鏈最直接、最純的單一股票代理。</td></tr><tr><td>NVIDIA</td><td class='dir-short'>SELL</td><td class='logic-cell'>雖非台灣主權風險資產，但供應鏈與 AI 擁擠交易都會受影響。</td></tr><tr><td>Advanced Micro Devices</td><td class='dir-short'>SELL</td><td class='logic-cell'>屬 AI/半導體供應鏈代理，會反映台海政策不確定性折價。</td></tr><tr><td rowspan='3'>4) 債券</td><td>10年美債期貨</td><td class='dir-long'>BUY</td><td class='logic-cell'>若科技股承壓，部分資金可能回流美債。</td></tr><tr><td>20年以上美債 ETF</td><td class='dir-long'>BUY</td><td class='logic-cell'>若市場升高供應鏈尾部風險，長債有配置性買盤。</td></tr><tr><td>德國公債期貨</td><td class='dir-long'>BUY</td><td class='logic-cell'>全球風險資產降溫時，Bund 可受益。</td></tr><tr><td rowspan='2'>5) 加密貨幣</td><td>比特幣期貨</td><td class='na'>不確定</td><td class='logic-cell'>有時被視為地緣與法幣對沖，但在科技股 risk-off 時也可能同跌。</td></tr><tr><td>以太幣現貨</td><td class='dir-short'>不確定 / SELL</td><td class='logic-cell'>若市場把台海訊號解讀成科技風險折價，ETH 常跟高 beta 科技一起承壓。</td></tr><tr><td rowspan='3'>6) 外匯貨幣對</td><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='logic-cell'>東亞安全風險升溫時，JPY 通常是最直接的亞洲避險貨幣。</td></tr><tr><td>澳元兌美元</td><td class='dir-short'>SELL</td><td class='logic-cell'>若市場擔心亞洲供應鏈與區域風險，AUD 常承壓。</td></tr><tr><td>美元兌瑞郎</td><td class='dir-short'>SELL</td><td class='logic-cell'>若全球科技與供應鏈風險帶來 broader risk-off，CHF 可受益。</td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-attack">一、穿透性強（易形成延續多日行情）</h2>
+<div class="logic"><b>判斷邏輯：</b>穿透性 = 定價驅動因子是「結構性慢變量」（供需路徑、庫存、運距、產能、政策路徑）而非「情緒性快變量」。慢變量單向釋放、有慣性、可被後續數據反覆坐實，適合順勢趨勢單 + 移動止損。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>穿透邏輯（驅動變量／傳導機制／時間尺度／失效條件）</th></tr></thead>
+<tbody>
+<tr><td>Taiwan Semiconductor ADR</td><td class='dir-short'>SELL</td><td class='price'>342.75<br><span class='warn'>Yahoo Finance 歷史頁 2026-12-29 close</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>346.0</span><br><span class='tag'>SL</span><span class='sl'>352.0</span><br><span class='tag'>TP</span><span class='tp'>330.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>美方對台表述漂移提高供應鏈風險折現率</span><span class='mech'><span class='mech-label'>傳導機制：</span>TSM 直接綁定台海供應鏈與全球 AI 產能核心，是最純單股代理</span><span class='mech'><span class='mech-label'>時間尺度：</span>2–15 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若各方迅速修正表述、TSM 重回並站穩 352 上方</span></span><span class='tier t1'>高穿透 第一梯隊</span></td></tr><tr><td>NVIDIA</td><td class='dir-short'>SELL</td><td class='price'>140.1100<br><span class='warn'>獨立行情快照 2026-12-29 19:20 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>142.2</span><br><span class='tag'>SL</span><span class='sl'>145.8</span><br><span class='tag'>TP</span><span class='tp'>134.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>台海政策訊號疊加 AI 擁擠交易</span><span class='mech'><span class='mech-label'>傳導機制：</span>NVDA 會把供應鏈不確定性與估值壓縮一起反映</span><span class='mech'><span class='mech-label'>時間尺度：</span>2–10 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若市場重新定義為單次失言、NVDA 站回 145.8 上方</span></span><span class='tier t1'>中高穿透</span></td></tr><tr><td>Advanced Micro Devices</td><td class='dir-short'>SELL</td><td class='price'>476.95<br><span class='warn'>Yahoo Finance 歷史頁 2026-12-29 close</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>481.0</span><br><span class='tag'>SL</span><span class='sl'>492.0</span><br><span class='tag'>TP</span><span class='tp'>455.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>半導體供應鏈風險溢價上升</span><span class='mech'><span class='mech-label'>傳導機制：</span>AMD beta 高，台海政策不確定性若延伸，跌幅彈性可能大於 NVDA</span><span class='mech'><span class='mech-label'>時間尺度：</span>2–10 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若後續口徑降溫、AMD 收復 492 上方</span></span><span class='tier t1'>中高穿透</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-defense">二、防守性強（波動有限、情緒退潮快、適合對沖或短打）</h2>
+<div class="logic"><b>判斷邏輯：</b>由情緒性快變量（避險溢價、隱含波動率）驅動，屬「脈衝-衰減」。不適合裸持趨勢單，適合對沖腿或短打。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>角色</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>防守性質（為何穿透性弱／為何防守性強／風險）</th></tr></thead>
+<tbody>
+<tr><td>美元兌日圓</td><td class='na'>對沖腿</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span><br><span class='warn'>以反彈做空</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>東亞安全風險與 risk-off</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>若只是政策噪音，USD/JPY 很快回到殖利率主導</span><span class='mech'><span class='mech-label'>為何防守性強：</span>能在不承擔單股 idiosyncratic 風險下對沖亞洲風險</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若美元與美債殖利率繼續走強，空單承壓</span></span></td></tr><tr><td>黃金期貨 front-month</td><td class='na'>尾部保護</td><td class='price'>3552.9000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3548.0</span><br><span class='tag'>SL</span><span class='sl'>3518.0</span><br><span class='tag'>TP</span><span class='tp'>3600.0</span><br><span class='warn'>回檔承接</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>供應鏈核心地帶政策不確定性上升</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>並非即時軍事衝突，黃金未必像中東事件那樣強</span><span class='mech'><span class='mech-label'>為何防守性強：</span>適合作為跨資產尾部保護</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>高殖利率抑制金價斜率</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-both">三、可兼顧兩者（進可攻、退可守）</h2>
+<div class="logic"><b>判斷邏輯：</b>兼顧型 = 結構（進攻）+ 對沖（防守）內建於同一結構。能過濾整體 beta，只保留與本則新聞對應的純命題。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品/結構</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>攻守兼顧邏輯（進攻源／防守源／為何抗噪）</th></tr></thead>
+<tbody>
+<tr><td>Taiwan Semiconductor ADR</td><td class='dir-short'>SELL</td><td class='price'>342.75</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>346.0</span><br><span class='tag'>SL</span><span class='sl'>352.0</span><br><span class='tag'>TP</span><span class='tp'>330.0</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>直擊台海供應鏈估值折價</span><span class='mech'><span class='mech-label'>防守源：</span>相對 NVDA/AMD 更純，不必同時賭整體 AI 情緒崩壞</span><span class='mech'><span class='mech-label'>為何抗噪：</span>比做 NQ 或更泛科技指數更少其他宏觀雜訊</span></td></tr><tr><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>若亞洲風險擴大，JPY 反應快</span><span class='mech'><span class='mech-label'>防守源：</span>可對沖單股消息修復風險</span><span class='mech'><span class='mech-label'>為何抗噪：</span>在政策訊號題材裡是最乾淨的 G10 風險代理</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-strat">四、策略推薦（事件驅動視角，附觸發條件）</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>策略</th><th>類型</th><th>交易價位（Limit / SL / TP）</th><th>邏輯 / 觸發條件（進場理由／工具選擇／加碼／止損反手）</th></tr></thead>
+<tbody>
+<tr><td>策略 A</td><td>核心進攻</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>346.0</span><br><span class='tag'>SL</span><span class='sl'>352.0</span><br><span class='tag'>TP</span><span class='tp'>330.0</span><br><span class='warn'>以 NYSE:TSM 放空為主</span></td><td class='logic-cell'><b>進場理由：</b>反彈至 346 附近放空<span class='mech'><span class='mech-label'>工具選擇：</span>NYSE:TSM</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若美中台官員口徑繼續互相強化，或再出現出口管制與軍售 headline</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若各方快速修正表述且 TSM 站穩 352，上述折價失效</span></span></td></tr><tr><td>策略 B</td><td>兼顧對沖</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span><br><span class='warn'>以 USD/JPY 為對沖腿</span></td><td class='logic-cell'><b>進場理由：</b>USD/JPY 反彈做空<span class='mech'><span class='mech-label'>工具選擇：</span>即期:USD/JPY</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若 NVDA、AMD 與 TSM 同步走弱且黃金走高，可加碼</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若只是單次政治噪音、風險資產回穩，空日圓腿先撤</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="item-wrap">
+<h2 class="s-item-watch">【第④項｜監控級】北韓宣布將進一步擴張核武力量，東北亞風險升溫但尚未形成即時市場主線 · 26.12.29</h2>
+<div class="item-body">
+<div class="grid4">
+  <div class="box"><h3>事件內容</h3><p>AP 報導，北韓領導人金正恩表示將進一步擴張核力量，並稱要把北韓永久鞏固為核武國家；報導還提到，北韓今年部署更多可由機動載具與地下發射系統發射的洲際彈道飛彈，並稱兩支新的機動 ICBM 戰略部隊將於 2027 年 1 月進入戰備狀態。</p></div>
+  <div class="box"><h3>市場反應</h3><p>今天這條線在全球市場中的實際價格衝擊，明顯低於中東與俄烏。沒有看到它單獨驅動全球風險資產大幅重新定價；更像是東北亞長尾風險再被確認一次。市場通常只會透過日圓、黃金與防務股做輕度定價，而不是對大盤做系統性重估。</p></div>
+  <div class="box"><h3>政治角度</h3><p>北韓此時強化核姿態，一方面是延續對美韓談判籌碼，一方面也在美國近期多線對外用兵背景下，把自身包裝成必須擁核自保。這對東北亞安全並非新衝突，但它提高了 2027 年初試射、軍演、聯合回應的機率。</p></div>
+  <div class="box"><h3>金融角度</h3><p>可交易表達以 USD/JPY、COMEX:GC、NYSE:LMT、NYSE:RTX 為主；但整體只適合作為低槓桿避險觀察，不建議把它當成今天的主交易邏輯。除非後續出現試射落點異常、韓日聯合軍事回應、或美軍前沿部署升級，否則仍維持監控級。</p></div>
+</div>
+
+<h2 class="s-tools">會影響哪些金融工具 / 產品</h2>
+<div class="logic"><b>本項事件的傳導清單。</b>按期貨、期權、股票、債券、加密貨幣、外匯六類列舉；沒有穩定連結的類別標明「不建議納入」，不為填滿而編造。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>類別</th><th>產品</th><th>方向</th><th>為何受影響（傳導）</th></tr></thead>
+<tbody>
+<tr><td rowspan='2'>1) 期貨</td><td>黃金期貨 front-month</td><td class='dir-long'>BUY</td><td class='logic-cell'>東北亞尾部風險抬升時，黃金得到少量避險保費。</td></tr><tr><td>Nasdaq 100 期貨 front-month</td><td class='na'>中性</td><td class='logic-cell'>單靠北韓政策表述通常不足以讓美國科技股大幅重定價。</td></tr><tr><td rowspan='2'>2) 期權</td><td>黃金期權</td><td class='dir-long'>BUY CALL</td><td class='logic-cell'>若擔心後續試射或突發軍演，期權比追價更合適。</td></tr><tr><td>RTX 單股期權</td><td class='dir-long'>BUY CALL</td><td class='logic-cell'>若市場聯想到導彈防禦需求，RTX 可做溫和表達。</td></tr><tr><td rowspan='2'>3) 股票</td><td>Lockheed Martin</td><td class='dir-long'>BUY</td><td class='logic-cell'>結構性受益於防務預算與防空敘事。</td></tr><tr><td>RTX Corporation</td><td class='dir-long'>BUY</td><td class='logic-cell'>若市場聚焦飛彈與防空部署，題材貼合度高。</td></tr><tr><td rowspan='2'>4) 債券</td><td>10年美債期貨</td><td class='dir-long'>BUY / 輕微</td><td class='logic-cell'>若只做一般性避險，ZN 可受惠但力度有限。</td></tr><tr><td>7-10年美債 ETF</td><td class='dir-long'>BUY / 輕微</td><td class='logic-cell'>對股票帳戶而言較可執行，且波動小於長債。</td></tr><tr><td rowspan='2'>5) 加密貨幣</td><td>比特幣期貨</td><td class='na'>不確定</td><td class='logic-cell'>北韓新聞本身不足以穩定推動 BTC。</td></tr><tr><td>比特幣現貨</td><td class='na'>不確定</td><td class='logic-cell'>可觀察情緒，但不是主工具。</td></tr><tr><td rowspan='3'>6) 外匯貨幣對</td><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='logic-cell'>東北亞風險升溫時，JPY 是最直接的 G10 代理之一。</td></tr><tr><td>澳元兌美元</td><td class='dir-short'>SELL</td><td class='logic-cell'>亞太風險情緒受壓時，AUD 常被當區域風險代理。</td></tr><tr><td>美元兌瑞郎</td><td class='dir-short'>SELL / 輕微</td><td class='logic-cell'>一般性避險配置可支撐 CHF。</td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-attack">一、穿透性強（易形成延續多日行情）</h2>
+<div class="logic"><b>判斷邏輯：</b>穿透性 = 定價驅動因子是「結構性慢變量」（供需路徑、庫存、運距、產能、政策路徑）而非「情緒性快變量」。慢變量單向釋放、有慣性、可被後續數據反覆坐實，適合順勢趨勢單 + 移動止損。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>穿透邏輯（驅動變量／傳導機制／時間尺度／失效條件）</th></tr></thead>
+<tbody>
+<tr><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='price'>162.7180<br><span class='warn'>獨立行情快照 2026-12-29 19:20 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>162.95</span><br><span class='tag'>SL</span><span class='sl'>163.70</span><br><span class='tag'>TP</span><span class='tp'>161.80</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>東北亞尾部風險抬升</span><span class='mech'><span class='mech-label'>傳導機制：</span>若市場先行做輕度避險，JPY 是最直接的場內代理</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–3 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若未出現試射或軍演升級、且 USD/JPY 重新上破 163.70</span></span><span class='tier t1'>中高穿透</span></td></tr><tr><td>黃金期貨 front-month</td><td class='dir-long'>BUY</td><td class='price'>3552.9000<br><span class='warn'>獨立行情快照 GC=F 2026-12-29 19:00 ET</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3546.0</span><br><span class='tag'>SL</span><span class='sl'>3518.0</span><br><span class='tag'>TP</span><span class='tp'>3595.0</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>核姿態升級帶來少量尾部保費</span><span class='mech'><span class='mech-label'>傳導機制：</span>黃金是最標準的跨區域避險資產，但本條力度偏弱</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–3 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若市場完全忽略事件且 GC 跌破 3518</span></span><span class='tier t1'>中高穿透</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-defense">二、防守性強（波動有限、情緒退潮快、適合對沖或短打）</h2>
+<div class="logic"><b>判斷邏輯：</b>由情緒性快變量（避險溢價、隱含波動率）驅動，屬「脈衝-衰減」。不適合裸持趨勢單，適合對沖腿或短打。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>角色</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>防守性質（為何穿透性弱／為何防守性強／風險）</th></tr></thead>
+<tbody>
+<tr><td>美元兌瑞郎</td><td class='na'>輕量避險</td><td class='price'>0.8676</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>0.8690</span><br><span class='tag'>SL</span><span class='sl'>0.8735</span><br><span class='tag'>TP</span><span class='tp'>0.8615</span><br><span class='warn'>只適合小倉</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>一般性 risk-off</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>與北韓事件的直接映射比 JPY 更弱</span><span class='mech'><span class='mech-label'>為何防守性強：</span>若全球資金只做一般避險，CHF 仍可受益</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若美元主線偏強，跌幅有限</span></span></td></tr><tr><td>7-10年美債 ETF</td><td class='na'>防守腿</td><td class='price'>90.5100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>90.40</span><br><span class='tag'>SL</span><span class='sl'>90.10</span><br><span class='tag'>TP</span><span class='tp'>91.00</span><br><span class='warn'>低波動承接</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>溫和避險</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>事件尚未形成全球主線</span><span class='mech'><span class='mech-label'>為何防守性強：</span>比直接做風險資產更穩</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若殖利率不降反升，表現受限</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-both">三、可兼顧兩者（進可攻、退可守）</h2>
+<div class="logic"><b>判斷邏輯：</b>兼顧型 = 結構（進攻）+ 對沖（防守）內建於同一結構。能過濾整體 beta，只保留與本則新聞對應的純命題。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品/結構</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>攻守兼顧邏輯（進攻源／防守源／為何抗噪）</th></tr></thead>
+<tbody>
+<tr><td>美元兌日圓</td><td class='dir-short'>SELL</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>162.95</span><br><span class='tag'>SL</span><span class='sl'>163.70</span><br><span class='tag'>TP</span><span class='tp'>161.80</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>若試射或部署升級，JPY 可迅速走強</span><span class='mech'><span class='mech-label'>防守源：</span>若只是輕度避險，虧損也相對可控</span><span class='mech'><span class='mech-label'>為何抗噪：</span>比做防務股更不受個股消息干擾</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-strat">四、策略推薦（事件驅動視角，附觸發條件）</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>策略</th><th>類型</th><th>交易價位（Limit / SL / TP）</th><th>邏輯 / 觸發條件（進場理由／工具選擇／加碼／止損反手）</th></tr></thead>
+<tbody>
+<tr><td>策略 A</td><td>監控</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>162.95</span><br><span class='tag'>SL</span><span class='sl'>163.70</span><br><span class='tag'>TP</span><span class='tp'>161.80</span><br><span class='warn'>只做輕量防守單</span></td><td class='logic-cell'><b>進場理由：</b>USD/JPY 反彈至 162.95 一帶可小倉放空<span class='mech'><span class='mech-label'>工具選擇：</span>即期:USD/JPY</span><span class='mech'><span class='mech-label'>觸發加碼：</span>只有在出現試射、異常落點、韓日聯合軍事回應或美軍部署升級後才考慮加碼</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若沒有二次確認且 USD/JPY 上破 163.70，直接撤退</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<section class="item-wrap">
+<h2 class="s-item-watch">【第⑤項｜監控級】美國空襲古巴後續發酵，但市場已把它當區域政治事件而非全球能源主衝擊 · 26.12.29</h2>
+<div class="item-body">
+<div class="grid4">
+  <div class="box"><h3>事件內容</h3><p>AP 與 Reuters 相關報導顯示，美國週一對哈瓦那軍事設施發動空襲後，週二進入外交辯論與民航/區域交通擾動階段。聯合國緊急會議上，美古外交人員交鋒；FAA 週二則放寬部分飛越古巴空域限制，但東部限制仍在。FlightAware 數據顯示，哈瓦那機場當日抵達航班取消逾 65%、出發航班取消近 80%。</p></div>
+  <div class="box"><h3>市場反應</h3><p>這條消息對市場的直接效果，是航空與旅遊股承壓，但對全球能源市場的作用遠小於荷莫茲。市場之所以能偏穩，一個原因就是古巴沒有立即報復；因此今天它更像區域營運擾動，而非全球商品主線。</p></div>
+  <div class="box"><h3>政治角度</h3><p>這件事的風險在於美國對西半球動武門檻下降，而不在於古巴本身能否改寫全球能源供給。若美方把此模式延伸到更廣泛區域施壓，拉美資產的政治折價會提升；但在今天，這還沒成為全球資產主敘事。</p></div>
+  <div class="box"><h3>金融角度</h3><p>若一定要交易，聚焦直接受民航擾動影響的單一股票較合規，包括 NASDAQ:AAL、NASDAQ:UAL、NASDAQ:BKNG、NYSE:CCL。就全球資產價格衝擊力而言，這條線遠不如荷莫茲與俄烏，因此較適合事件型短打，不適合宏觀主倉。</p></div>
+</div>
+
+<h2 class="s-tools">會影響哪些金融工具 / 產品</h2>
+<div class="logic"><b>本項事件的傳導清單。</b>按期貨、期權、股票、債券、加密貨幣、外匯六類列舉；沒有穩定連結的類別標明「不建議納入」，不為填滿而編造。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>類別</th><th>產品</th><th>方向</th><th>為何受影響（傳導）</th></tr></thead>
+<tbody>
+<tr><td rowspan='2'>1) 期貨</td><td>黃金期貨 front-month</td><td class='dir-long'>BUY / 輕微</td><td class='logic-cell'>若事件外溢成更大範圍軍事風險，黃金才更受益。</td></tr><tr><td>WTI 原油期貨 front-month</td><td class='na'>中性</td><td class='logic-cell'>目前未直接改寫全球原油供需平衡。</td></tr><tr><td rowspan='3'>2) 期權</td><td>American Airlines 單股期權</td><td class='dir-long'>BUY PUT</td><td class='logic-cell'>航班取消、空域限制與旅運需求受抑時，AAL options 最精準。</td></tr><tr><td>United Airlines 單股期權</td><td class='dir-long'>BUY PUT</td><td class='logic-cell'>同樣直接反映航線中斷、成本上升與需求不確定。</td></tr><tr><td>黃金期權</td><td class='dir-long'>中性 / BUY CALL</td><td class='logic-cell'>只能作保險，非首選。</td></tr><tr><td rowspan='4'>3) 股票</td><td>American Airlines Group</td><td class='dir-short'>SELL</td><td class='logic-cell'>空域限制與區域民航擾動最直接壓到航空公司。</td></tr><tr><td>United Airlines</td><td class='dir-short'>SELL</td><td class='logic-cell'>飛航計畫、成本與乘客信心受影響。</td></tr><tr><td>Booking Holdings</td><td class='dir-short'>SELL</td><td class='logic-cell'>若市場擔心加勒比海與區域旅遊需求受擾，旅遊平台亦承壓。</td></tr><tr><td>Carnival Corp.</td><td class='dir-short'>SELL</td><td class='logic-cell'>加勒比海旅遊與郵輪敞口使其成為直接代理。</td></tr><tr><td rowspan='2'>4) 債券</td><td>10年美債期貨</td><td class='na'>中性</td><td class='logic-cell'>目前不足以單獨推動美債大幅避險買盤。</td></tr><tr><td>1-3年美債 ETF</td><td class='na'>中性</td><td class='logic-cell'>若投資人只做極短端停泊，SHY 可作防守工具，但不算有效 alpha。</td></tr><tr><td rowspan='2'>5) 加密貨幣</td><td>比特幣期貨</td><td class='na'>不確定</td><td class='logic-cell'>沒有穩定的加密傳導鏈。</td></tr><tr><td>以太幣現貨</td><td class='na'>不確定</td><td class='logic-cell'>不是合適主表達。</td></tr><tr><td rowspan='3'>6) 外匯貨幣對</td><td>美元兌日圓</td><td class='dir-short'>SELL / 輕微</td><td class='logic-cell'>若市場短暫避險，JPY 可能受益，但力度通常不大。</td></tr><tr><td>美元兌瑞郎</td><td class='dir-short'>SELL / 輕微</td><td class='logic-cell'>瑞郎也可能得到少量避險流，但受限於事件系統性不足。</td></tr><tr><td>歐元兌美元</td><td class='na'>中性</td><td class='logic-cell'>對歐元缺乏直接傳導。</td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-attack">一、穿透性強（易形成延續多日行情）</h2>
+<div class="logic"><b>判斷邏輯：</b>穿透性 = 定價驅動因子是「結構性慢變量」（供需路徑、庫存、運距、產能、政策路徑）而非「情緒性快變量」。慢變量單向釋放、有慣性、可被後續數據反覆坐實，適合順勢趨勢單 + 移動止損。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>穿透邏輯（驅動變量／傳導機制／時間尺度／失效條件）</th></tr></thead>
+<tbody>
+<tr><td>American Airlines Group</td><td class='dir-short'>SELL</td><td class='price'>12.17<br><span class='warn'>Yahoo Finance quote 頁 2026-12-29 收盤時段可核</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>12.25</span><br><span class='tag'>SL</span><span class='sl'>12.55</span><br><span class='tag'>TP</span><span class='tp'>11.55</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>航班取消與空域擾動</span><span class='mech'><span class='mech-label'>傳導機制：</span>AAL 直接承受區域航線與旅運需求壓力，是最純的民航代理</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–5 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若 FAA 限制快速解除且 AAL 站回 12.55 上方</span></span><span class='tier t1'>中高穿透</span></td></tr><tr><td>United Airlines</td><td class='dir-short'>SELL</td><td class='price'>107.88<br><span class='warn'>Yahoo Finance 歷史頁 2026-12-29 close</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>108.40</span><br><span class='tag'>SL</span><span class='sl'>110.80</span><br><span class='tag'>TP</span><span class='tp'>103.80</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>區域航線與營運風險上升</span><span class='mech'><span class='mech-label'>傳導機制：</span>UAL 對航班調整與乘客信心更敏感，但彈性低於 AAL</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–5 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若限制解除、UAL 收復 110.80</span></span><span class='tier t1'>中高穿透</span></td></tr><tr><td>Carnival Corp.</td><td class='dir-short'>SELL</td><td class='price'>29.85<br><span class='warn'>Yahoo Finance 歷史頁 2026-12-29 close</span></td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>30.10</span><br><span class='tag'>SL</span><span class='sl'>31.10</span><br><span class='tag'>TP</span><span class='tp'>28.20</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>加勒比海旅遊與郵輪敞口</span><span class='mech'><span class='mech-label'>傳導機制：</span>若市場只做區域旅遊擾動，CCL 比油價更對題</span><span class='mech'><span class='mech-label'>時間尺度：</span>1–5 個交易日</span><span class='mech'><span class='mech-label'>失效條件：</span><span class='risk'>若旅遊限制快速修復且 CCL 站回 31.10</span></span><span class='tier t1'>中高穿透</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-defense">二、防守性強（波動有限、情緒退潮快、適合對沖或短打）</h2>
+<div class="logic"><b>判斷邏輯：</b>由情緒性快變量（避險溢價、隱含波動率）驅動，屬「脈衝-衰減」。不適合裸持趨勢單，適合對沖腿或短打。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品</th><th>角色</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>防守性質（為何穿透性弱／為何防守性強／風險）</th></tr></thead>
+<tbody>
+<tr><td>黃金期貨 front-month</td><td class='na'>尾部保險</td><td class='price'>3552.9000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3548.0</span><br><span class='tag'>SL</span><span class='sl'>3518.0</span><br><span class='tag'>TP</span><span class='tp'>3590.0</span><br><span class='warn'>非主工具</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>若西半球軍事風險外溢</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>目前市場把古巴視為區域事件，黃金反應有限</span><span class='mech'><span class='mech-label'>為何防守性強：</span>若意外升級，可作保險腿</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>若未外溢，金價不一定有回報</span></span></td></tr><tr><td>美元兌日圓</td><td class='na'>輕微對沖</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.80</span><br><span class='warn'>小倉</span></td><td class='logic-cell'><b>驅動變量：</b><span class='var'>短暫 risk-off</span><span class='mech'><span class='mech-label'>為何穿透性弱：</span>古巴事件對全球系統性風險不足</span><span class='mech'><span class='mech-label'>為何防守性強：</span>作短暫避險仍有可用性</span><span class='mech'><span class='mech-label'>風險：</span><span class='risk'>很容易回歸利差主線</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-both">三、可兼顧兩者（進可攻、退可守）</h2>
+<div class="logic"><b>判斷邏輯：</b>兼顧型 = 結構（進攻）+ 對沖（防守）內建於同一結構。能過濾整體 beta，只保留與本則新聞對應的純命題。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>產品/結構</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>攻守兼顧邏輯（進攻源／防守源／為何抗噪）</th></tr></thead>
+<tbody>
+<tr><td>American Airlines Group</td><td class='dir-short'>SELL</td><td class='price'>12.17</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>12.25</span><br><span class='tag'>SL</span><span class='sl'>12.55</span><br><span class='tag'>TP</span><span class='tp'>11.55</span></td><td class='logic-cell'><span class='mech'><span class='mech-label'>進攻源：</span>直接吃航班與空域擾動</span><span class='mech'><span class='mech-label'>防守源：</span>若消息未升級，個股空頭邏輯仍成立，不必依賴全球 risk-off</span><span class='mech'><span class='mech-label'>為何抗噪：</span>比做 GC 或 USD/JPY 更貼近事件本身</span></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<h2 class="s-strat">四、策略推薦（事件驅動視角，附觸發條件）</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>策略</th><th>類型</th><th>交易價位（Limit / SL / TP）</th><th>邏輯 / 觸發條件（進場理由／工具選擇／加碼／止損反手）</th></tr></thead>
+<tbody>
+<tr><td>策略 A</td><td>事件短打</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>12.25</span><br><span class='tag'>SL</span><span class='sl'>12.55</span><br><span class='tag'>TP</span><span class='tp'>11.55</span><br><span class='warn'>以 AAL 為主</span></td><td class='logic-cell'><b>進場理由：</b>AAL 反彈至 12.25 一帶放空<span class='mech'><span class='mech-label'>工具選擇：</span>NASDAQ:AAL</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若 FAA 限制重新擴大、或哈瓦那航班取消率再升高可加碼</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若限制快速解除、AAL 站回 12.55，上述交易理由失效</span></span></td></tr><tr><td>策略 B</td><td>次主策略</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>108.40</span><br><span class='tag'>SL</span><span class='sl'>110.80</span><br><span class='tag'>TP</span><span class='tp'>103.80</span><br><span class='warn'>以 UAL 為較穩代理</span></td><td class='logic-cell'><b>進場理由：</b>UAL 反彈至 108.40 一帶放空<span class='mech'><span class='mech-label'>工具選擇：</span>NASDAQ:UAL</span><span class='mech'><span class='mech-label'>觸發加碼：</span>若更多航空公司調整航線可加碼</span><span class='mech'><span class='mech-label'>觸發止損/反手：</span><span class='risk'>若空域恢復與營運正常化，退出</span></span></td></tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+
+<section class="tradebook">
+<h2 class="s-strat">綜合交易列表（彙總今日全部新聞）</h2>
+<div class="logic" style="margin:12px;"><b>用法：</b>這是把上面各則新聞去重後的可執行場內品種清單。只含具體 ticker/合約，並附數字現價與 Limit/SL/TP。</div>
+<div class="table-scroll">
+<table>
+<thead><tr><th>#</th><th>產品（venue/ticker）</th><th>方向</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>關聯新聞</th><th>綜合邏輯</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Valero Energy<br><span class='warn'>NYSE / VLO</span></td><td class='dir-long'>BUY</td><td class='price'>377.7100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>374.0</span><br><span class='tag'>SL</span><span class='sl'>366.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span></td><td>1</td><td class='logic-cell'>中東航運風險若不消退，最有穿透性的不是單純 headline，而是成品油與煉化利差的延續。VLO 比大盤與大型綜合油股更直接映射這條邏輯，且現價可核驗。</td></tr><tr><td>2</td><td>Marathon Petroleum<br><span class='warn'>NYSE / MPC</span></td><td class='dir-long'>BUY</td><td class='price'>376.5700</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>373.0</span><br><span class='tag'>SL</span><span class='sl'>365.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span></td><td>1</td><td class='logic-cell'>MPC 與 VLO 同屬最乾淨的美國煉化代理，若市場從油輪事件轉向成品鏈風險定價，MPC 的延續性通常高於單純做 CL。它也符合主流場內可直接下單與現價可核條件。</td></tr><tr><td>3</td><td>WTI 原油期貨 front-month<br><span class='warn'>CME / CL</span></td><td class='dir-long'>BUY</td><td class='price'>78.6000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>78.0</span><br><span class='tag'>SL</span><span class='sl'>76.4</span><br><span class='tag'>TP</span><span class='tp'>81.8</span></td><td>1</td><td class='logic-cell'>荷莫茲海運風險仍是今日主線，CL 是最直接的全球能源風險代理。雖然實際斷供未發生，但只要保險、護航與改道成本上升，前端油價仍有上修空間。</td></tr><tr><td>4</td><td>黃金期貨 front-month<br><span class='warn'>COMEX / GC</span></td><td class='dir-long'>BUY</td><td class='price'>3552.9000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3546.0</span><br><span class='tag'>SL</span><span class='sl'>3516.0</span><br><span class='tag'>TP</span><span class='tp'>3612.0</span></td><td>1, 2, 3, 4, 5</td><td class='logic-cell'>黃金同時承接中東、俄烏、台海與北韓的尾部風險，是跨事件的共通防守腿。雖然 10Y 殖利率在 5.0640 附近會壓抑漲幅，但若任一戰線升級，GC 的反應仍最乾淨。</td></tr><tr><td>5</td><td>美元兌日圓<br><span class='warn'>即期 / USD/JPY</span></td><td class='dir-short'>SELL</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span></td><td>1, 2, 3, 4, 5</td><td class='logic-cell'>USD/JPY 是五條新聞裡最通用的場內避險腿，尤其對中東、俄烏與東亞風險都能快速反映。缺點是容易被美日利差與殖利率主線拉回，因此適合對沖或短打，不宜孤注一擲。</td></tr><tr><td>6</td><td>Taiwan Semiconductor ADR<br><span class='warn'>NYSE / TSM</span></td><td class='dir-short'>SELL</td><td class='price'>342.75</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>346.0</span><br><span class='tag'>SL</span><span class='sl'>352.0</span><br><span class='tag'>TP</span><span class='tp'>330.0</span></td><td>3</td><td class='logic-cell'>台海風險現階段不是戰場溢價，而是政策與供應鏈折現率。TSM 是最純的單股代理，比泛科技指數更能對題，且若後續官方口徑繼續混亂，壓力可延續多日。</td></tr><tr><td>7</td><td>7-10年美債 ETF<br><span class='warn'>NASDAQ / IEF</span></td><td class='dir-long'>BUY</td><td class='price'>90.5100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>90.45</span><br><span class='tag'>SL</span><span class='sl'>90.10</span><br><span class='tag'>TP</span><span class='tp'>91.20</span></td><td>2, 4</td><td class='logic-cell'>若市場只做溫和避險而非全面衝擊通膨，中天期美債比長端更乾淨。IEF 對俄烏與北韓這種非能源主導的地緣事件更合適，也能對沖股票腿波動。</td></tr><tr><td>8</td><td>歐元兌美元<br><span class='warn'>即期 / EUR/USD</span></td><td class='dir-short'>SELL</td><td class='price'>1.0669</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>1.0690</span><br><span class='tag'>SL</span><span class='sl'>1.0735</span><br><span class='tag'>TP</span><span class='tp'>1.0580</span></td><td>2</td><td class='logic-cell'>若俄烏在停火窗口前升級到更高烈度，歐元作為區域貨幣通常先被折價。這是表達歐洲風險最乾淨的 FX 工具之一，且不需承擔單一防務股 idiosyncratic risk。</td></tr><tr><td>9</td><td>American Airlines Group<br><span class='warn'>NASDAQ / AAL</span></td><td class='dir-short'>SELL</td><td class='price'>12.17</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>12.25</span><br><span class='tag'>SL</span><span class='sl'>12.55</span><br><span class='tag'>TP</span><span class='tp'>11.55</span></td><td>5</td><td class='logic-cell'>古巴事件雖非全球主線，但對民航營運擾動有直接映射。AAL 是區域民航與空域限制的純事件短打工具，適合小倉快進快出。</td></tr><tr><td>10</td><td>NVIDIA<br><span class='warn'>NASDAQ / NVDA</span></td><td class='dir-short'>SELL</td><td class='price'>140.1100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>142.2</span><br><span class='tag'>SL</span><span class='sl'>145.8</span><br><span class='tag'>TP</span><span class='tp'>134.0</span></td><td>3</td><td class='logic-cell'>若台海政策訊號被市場視為供應鏈與 AI 估值折價的一部分，NVDA 會受壓，但它同時受 broader AI 交易擁擠影響，因此純度低於 TSM。它更適合作為 TSM 之外的次級延伸空頭。</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+
+<section class="tradebook finalbook">
+<h2 class="s-both">地緣×宏觀｜多空角力後最推薦</h2>
+<div class="logic" style="margin:12px;"><b>用法：</b>在上方「綜合交易列表」基礎上，再疊加利率/通膨/美元/風險偏好等宏觀因素；
+只保留多頭與空頭互相角力後仍站得住的精選單。信心欄：高 / 中 / 觀察。</div>
+<div class="logic" style="margin:12px;"><b>裁決總結：</b>今天的地緣主線仍由中東航運風險主導，俄烏提供次級避險支撐，台海則把風險從軍事 headline 轉成供應鏈折現率。宏觀上，10Y 殖利率仍在 5.0640 附近，代表避險資產不會無差別受惠，因此黃金與長債都要接受利率壓制。多空角力後，最值得優先執行的是能把地緣事件轉成企業現金流與利差的煉化股，其次才是原油與黃金。台海與古巴仍可交易，但更適合用單股事件單而非作整體宏觀主倉。組合層上，進攻腿以 VLO/MPC/CL 為主，防守腿保留 GC 與小倉 USD/JPY，避免單押一條 headline。</div>
+
+<div class="table-scroll">
+<table>
+<thead><tr><th>#</th><th>產品（venue/ticker）</th><th>方向</th><th>信心</th><th>現時價格</th><th>交易價位（Limit / SL / TP）</th><th>多空角力與裁決</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Valero Energy<br><span class='warn'>NYSE / VLO</span></td><td class='dir-long'>BUY</td><td>高</td><td class='price'>377.7100</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>374.0</span><br><span class='tag'>SL</span><span class='sl'>366.0</span><br><span class='tag'>TP</span><span class='tp'>392.0</span></td><td class='logic-cell'><b>多頭：</b>地緣面上，荷莫茲油輪觸雷與護航、保險、改道成本上升，最容易持續轉化成成品油鏈與煉化利差的交易。宏觀面上，即使美債殖利率高、股市對高估值科技偏保守，煉化股也能受益於商品與利差邏輯，而不必仰賴全面 risk-on。<br><b>空頭：</b>若中東事件被快速證實為孤立事故，或後續護航安排讓市場認定供應不中斷，成品鏈風險溢價會收縮。宏觀上若油價無法續漲、同時整體股市風險偏好惡化，煉化股也可能被 broad selloff 拖累。<br><b>角力裁決：</b>相較於直接追 CL 或單純買黃金，VLO 更能把地緣事件轉成企業層面的現金流與利差敘事，且受高利率壓制相對較小。它同時兼具穿透性與一定防守性，是今天最值得優先執行的場內代理之一。<br><b>執行：</b>若要把今天的地緣主線落到最可執行的標的，VLO 是比追 headline 更乾淨的選擇。</td></tr><tr><td>2</td><td>WTI 原油期貨 front-month<br><span class='warn'>CME / CL</span></td><td class='dir-long'>BUY</td><td>中</td><td class='price'>78.6000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>78.0</span><br><span class='tag'>SL</span><span class='sl'>76.4</span><br><span class='tag'>TP</span><span class='tp'>81.8</span></td><td class='logic-cell'><b>多頭：</b>地緣面上，荷莫茲仍是全球能源供應鏈的 choke point，哪怕未全面斷供，只要市場認定海運與保險風險上升，CL 就有再定價空間。宏觀上，若通膨擔憂重新升溫或美元未進一步急升，前端原油可直接反映供應風險。<br><b>空頭：</b>若市場把事件定義為尾部而非即時供應衝擊，且風險資產轉弱帶動需求擔憂，CL 可能漲不動。宏觀上，高殖利率與偏強美元也可能抑制商品反彈。<br><b>角力裁決：</b>CL 比股票更純粹表達中東供應風險，但也更容易受宏觀需求與美元波動干擾，因此信心略低於 VLO。它適合作為主線商品腿，但不建議孤立重倉。<br><b>執行：</b>中東主線仍在，CL 是最直接的價格容器，但要接受它比煉化股更受宏觀雜訊影響。</td></tr><tr><td>3</td><td>黃金期貨 front-month<br><span class='warn'>COMEX / GC</span></td><td class='dir-long'>BUY</td><td>中</td><td class='price'>3552.9000</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>3546.0</span><br><span class='tag'>SL</span><span class='sl'>3516.0</span><br><span class='tag'>TP</span><span class='tp'>3612.0</span></td><td class='logic-cell'><b>多頭：</b>地緣面上，俄烏、台海、北韓與中東四條線都能把尾部保費導向黃金，因此它是最廣泛的共通防守腿。宏觀面上，若股市風險偏好轉弱、美元未明顯再升，GC 能吸收避險資金。<br><b>空頭：</b>黃金最大的逆風是 10Y 殖利率 5.0640 仍高，代表實質利率與美元主線仍會壓制上漲斜率。若地緣事件沒有進一步升級，GC 很可能只保留保險價值而非趨勢行情。<br><b>角力裁決：</b>GC 不如 VLO 或 CL 那麼直接映射單一事件，但勝在跨事件共用、組合層效率高。當多條地緣風險同時存在時，它是最值得保留的防守核心。<br><b>執行：</b>黃金不是今天最有 alpha 的進攻腿，但它是今天最有必要保留的防守腿。</td></tr><tr><td>4</td><td>Taiwan Semiconductor ADR<br><span class='warn'>NYSE / TSM</span></td><td class='dir-short'>SELL</td><td>中</td><td class='price'>342.75</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>346.0</span><br><span class='tag'>SL</span><span class='sl'>352.0</span><br><span class='tag'>TP</span><span class='tp'>330.0</span></td><td class='logic-cell'><b>多頭：</b>空頭邏輯在於台海議題開始從軍事情緒轉成政策與供應鏈折現率，TSM 是最純的單股載體。宏觀面上，若高估值科技本就脆弱，任何政策表述噪音都更容易被放大。<br><b>空頭：</b>若市場迅速把事件重新定義為單次失言，TSM 可能很快回到 AI 與基本面主線。宏觀上，若科技股整體回穩、美元與殖利率不再擾動，TSM 的地緣折價可能很快消失。<br><b>角力裁決：</b>相較於 NVDA 與 AMD，TSM 的題材純度更高，較少受到 AI 擁擠交易本身的雜訊影響。它不是全天候主倉，但在今日清單裡是最值得保留的地緣供應鏈空頭。<br><b>執行：</b>若要押台海政策訊號而非泛科技回調，TSM 是比 NVDA/AMD 更對題的空頭工具。</td></tr><tr><td>5</td><td>美元兌日圓<br><span class='warn'>即期 / USD/JPY</span></td><td class='dir-short'>SELL</td><td>觀察</td><td class='price'>162.7180</td><td class='lvl'><span class='tag'>Limit</span><span class='lim'>163.00</span><br><span class='tag'>SL</span><span class='sl'>163.80</span><br><span class='tag'>TP</span><span class='tp'>161.30</span></td><td class='logic-cell'><b>多頭：</b>地緣面上，USD/JPY 幾乎對五條新聞都能作為避險腿，尤其是中東、俄烏與東亞風險。宏觀上，若市場短線 risk-off，JPY 通常能較快承接。<br><b>空頭：</b>它最大的逆風是美日利差與美債殖利率仍偏高，可能讓 USD/JPY 對地緣消息反應短暫。若風險未升級而美元續強，空單很容易被擠回去。<br><b>角力裁決：</b>它不是今天 alpha 最高的方向，但在組合層對沖價值很高，可對沖 VLO、TSM、AAL 等事件腿的突發波動。相比單押 TLT 或 CHF，USD/JPY 更靈活、流動性也更好。<br><b>執行：</b>把 USD/JPY 當對沖腿而非主攻腿，會比單獨押方向更合理。</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
+<div class="summary">
+  <h2>多則新聞如何互相拉扯（組合層）</h2>
+  <blockquote>做中東主線、留黃金與日圓做保險、把台海與古巴當事件單，而不是把所有 headline 都當成同等主倉。</blockquote>
+  <blockquote>若多則新聞方向互相拉扯，組合層不應把每條新聞都機械獨立重倉，而要先分成三層：第一層是有穿透性的中東能源鏈進攻腿，第二層是跨事件共用的避險腿如 GC 與 USD/JPY，第三層才是台海與古巴這類事件型單股。當利率上行壓制黃金與長債時，應提高煉化股權重、降低單純避險資產權重；當風險快速外溢時，再提高 GC 與 USD/JPY 對沖比重。俄烏與北韓偏向觸發器，只有在外溢或越境訊號明確升級時才從監控轉進攻。</blockquote>
+</div>
+<div class="disc">
+  ⚠️ <strong>價位性質說明：</strong>上表為依各則新聞主命題設定的<strong>示意技術價位</strong>（必須含數字：round number + 近期結構高低），非投資建議，非精算模型輸出。<br>
+  🟢 <strong>場內硬性：</strong>只列具體可交易 ticker/合約；不含俄羅斯主權債、OTC 主權利差、OVX/BDTI 等無法零售下單品種。<br>
+  📌 圖例：<span class="lim">Limit=入場</span> ／ <span class="sl">SL=止損</span> ／ <span class="tp">TP=獲利</span>。<br>
+  Generated 2026-12-29 19:28 ET · Model gpt-5.4 · Hosted on GitHub Pages
+</div>
+</div>
+</body>
+</html>
